@@ -1,0 +1,32 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_223C162D_28D0_327B_41A6_F15BF5284F20.label = 2
+panorama_223C0E69_28D0_32F8_41BE_A55E63EED87E.label = 3
+panorama_223C06A7_28D1_D277_41BA_B9D52F06A692.label = 4
+panorama_223C0ED1_28D1_D228_41C2_CBC085AACA1B.label = 5
+panorama_223DD6EE_28D1_F3F8_41AA_CF64126F9F2B.label = 6
+panorama_223DEF21_28D1_F26B_41BE_6E683C0014D6.label = 7
+panorama_223C2012_28D0_2E29_41A2_3FC23DDBB8EE.label = 8
+panorama_223CCD1A_28D0_5658_41C0_9052B346A920.label = Aanganwadi
+panorama_223C57DF_28D0_31D7_419D_E2071931151D.label = Cottage
+panorama_223C7060_28D0_6EE8_41BA_37D0EF95547F.label = Highest View
+panorama_223C6847_28D0_5E37_41B7_422A7229874D.label = River
+panorama_223D8F5E_28D1_D2D8_41A6_268D91C4191F.label = Temple
+panorama_248D03C8_28D0_3238_4184_02997D03D1D2.label = Walk Through
+panorama_223C2D88_28D0_7638_41BA_C08699538656.label = Water Body
+
+## Skin
+
+### Label
+Label_3F351109_2970_6E3B_41B6_788335444EED_mobile.text = Vedanta  Wisdom University 
+Label_3F351109_2970_6E3B_41B6_788335444EED.text = Vedanta  Wisdom University (Proposed)
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Untitled 16
